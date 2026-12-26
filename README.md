@@ -4,7 +4,7 @@
 
 ### 🚀 Aspiring AI/ML Engineer | Python Developer | CSE Student
 
-I am a second-year student in Artificial Intelligence & Machine Learning (AIML) at the University of Mumbai. I am passionate about building intelligent systems, working with data, and exploring the intersection of software development and AI.
+I am a Third-year student in Artificial Intelligence & Machine Learning (AIML) at the University of Mumbai. I am passionate about building intelligent systems, working with data, and exploring the intersection of software development and AI.
 
 ---
 
