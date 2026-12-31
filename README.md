@@ -34,10 +34,10 @@
 ![Python, Java, C++, HTML, CSS, JavaScript, Django, MySQL, OpenCV, Git, GitHub, VS Code](https://skillicons.dev/icons?i=py,java,cpp,html,css,js,django,mysql,opencv,git,github,vscode)
 
 <p align="left">
-  <img src="https://gitshine.com/api/top-langs?username=harshadtech22&amp;layout=compact&amp;theme=onedark" alt="Most Used Languages for harshadtech22" />
+<img src="https://gitshine.com/api/top-langs?username=harshadtech22&amp;layout=compact&amp;theme=onedark" alt="Most Used Languages for harshadtech22" />
 <p align="center">
-  <img src="https://gitshine.com/api?username=harshadtech22&amp;show_icons=true&amp;theme=onedark"
-       alt="Harshad's GitHub Stats" />
-</p>
+<img src="https://gitshine.com/api?username=harshadtech22&amp;show_icons=true&amp;theme=onedark"
+ alt="Harshad's GitHub Stats" />
+</p align ="right">
   <img src="https://streak-stats.demolab.com/?user=harshadtech22&amp;theme=onedark" alt="GitHub Streak for harshadtech22" />
 </p>
