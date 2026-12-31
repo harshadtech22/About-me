@@ -36,6 +36,6 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harshadtech22&show_icons=true&locale=en&layout=compact" alt="harshadtech22" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harshadtech22&show_icons=true&locale=en" alt="harshadtech22" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harshadtech22&" alt="harshadtech22" /></p>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=harshadtech22&amp;theme=onedark" alt="GitHub Streak for harshadtech22" />
+</p>
