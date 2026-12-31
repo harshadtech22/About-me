@@ -3,7 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harshadtech22&label=Profile%20views&color=0e75b6&style=flat" alt="harshadtech22" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harshadtech22" alt="harshadtech22" /></a> </p>
+<p align="left">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://gitshine.com/trophy?username=harshadtech22&amp;theme=onedark&amp;column=4&amp;margin-w=10&amp;margin-h=10" alt="harshadtech22" />
+  </a>
+</p>
 
 - 🔭 I’m currently working on [FindIt](https://github.com/harshadtech22/FindIt.git)
 
