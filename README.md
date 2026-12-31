@@ -33,8 +33,9 @@
 
 ![Python, Java, C++, HTML, CSS, JavaScript, Django, MySQL, OpenCV, Git, GitHub, VS Code](https://skillicons.dev/icons?i=py,java,cpp,html,css,js,django,mysql,opencv,git,github,vscode)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harshadtech22&show_icons=true&locale=en&layout=compact" alt="harshadtech22" /></p>
-
+<p align="left">
+  <img src="https://gitshine.com/api/top-langs?username=harshadtech22&amp;layout=compact&amp;theme=onedark" alt="Most Used Languages for harshadtech22" />
+</p>
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harshadtech22&show_icons=true&locale=en" alt="harshadtech22" /></p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=harshadtech22&amp;theme=onedark" alt="GitHub Streak for harshadtech22" />
