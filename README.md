@@ -26,9 +26,15 @@
 - ⚡ Fun fact **I enjoy turning real-world problems into practical solutions using Python and AI.**
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/harshad-prasad-a27791305/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="https://harshad-portfolio-beta.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-087F6A?style=for-the-badge" alt="Portfolio" />
+  </a>
+</p>
 <h3 align="left">Languages and Tools:</h3>
 
 ![Python, Java, C++, HTML, CSS, JavaScript, Django, MySQL, OpenCV, Git, GitHub, VS Code](https://skillicons.dev/icons?i=py,java,cpp,html,css,js,django,mysql,opencv,git,github,vscode)
